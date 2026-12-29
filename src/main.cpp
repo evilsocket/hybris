@@ -70,7 +70,8 @@ int main( int argc, char *argv[], char* envp[] ){
     __hyb_vm = vm_create();
 
     int index = 0;
-    char c, multiplier, *p;
+    int c;
+    char multiplier, *p;
     long gc_threshold,
 		 mm_threshold;
 
